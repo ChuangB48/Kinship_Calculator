@@ -27,7 +27,9 @@ function render(){
         }
         else{
             document.getElementById("question_text").innerHTML+="&ensp;的&ensp;"+buttons[0][memory[a]];
-            point=relatives_table[point][memory[a]];
+            if(point!==-1){
+                point=relatives_table[point][memory[a]];
+            }
             if(point===-1){
                 document.getElementById("answer_text").innerHTML="無法顯示";
             }
