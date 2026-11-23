@@ -3,16 +3,19 @@ function calculate(event){
     rollback();
     memory.push(event);
     render();
+    return;
 }
 function all_clear(){
     rollback();
     memory=[];
     render();
+    return;
 }
 function back(){
     rollback();
     memory.pop();
     render();
+    return;
 }
 function render(){
     rollback();
@@ -38,6 +41,7 @@ function render(){
             }
         }
     }
+    return;
 }
 function equal(){
     rollback();
@@ -53,11 +57,13 @@ function equal(){
             window.clearInterval(time);
         }
     },3);
+    return;
 }
 function rollback(){
     document.getElementById("answer").style.width="40%";
     document.getElementById("answer").style.height="40%";
     document.getElementById("answer_text").style.fontSize="x-large";
+    return;
 }
 document.addEventListener("keydown",event=>{
     if(event.code==="Digit1"){
@@ -111,4 +117,5 @@ document.addEventListener("keydown",event=>{
     else if(event.code==="Enter"||event.code==="Equal"){
         equal();
     }
+    return;
 });
